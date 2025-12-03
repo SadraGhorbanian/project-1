@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fa" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Analytics Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Analytics Dashboard</h1>
+      <button id="themeToggle">Dark Mode</button>
+    </header>
+
+    <div class="stats">
+      <div class="card"><h3>کاربران</h3><p>12,483</p><span class="up">+12%</span></div>
+      <div class="card"><h3>درآمد</h3><p>۳۴۸ میلیون</p><span class="up">+8%</span></div>
+      <div class="card"><h3>سفارشات</h3><p>1,234</p><span class="down">-3%</span></div>
+      <div class="card"><h3>نرخ تبدیل</h3><p>3.24%</p><span class="up">+1.2%</span></div>
+    </div>
+
+    <div class="chart-container">
+      <canvas id="myChart"></canvas>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
